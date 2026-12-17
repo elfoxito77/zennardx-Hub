@@ -1,6 +1,6 @@
 {
-  "version_code": 7,
-  "version_name": "1.6.0",
-  "download_url": "https://github.com/elfoxito77/zennardx-Hub/releases/tag/v1.6",
-  "changelog": "ZennardX Hub 1.6 ESTABLE: mejoras en el sistema de descargas, notificaciones de progreso, gestión de archivos y estabilidad."
-} 
+  "version_code": 8,
+  "version_name": "1.7.0",
+  "download_url": "https://github.com/elfoxito77/zennardx-Hub/releases/tag/v1.7",
+  "changelog": "ZennardX Hub 1.7:\n• Descargas más estables: ya no marca error de servidor al bajar varios archivos\n• APK ya no se guardan como .bin\n• Nueva pantalla de Descargas con scroll y pestañas\n• La app ya no se reinicia en segundo plano\n• Notificaciones nuevas con icono y botones\n• Botones del navegador corregidos"
+}
